@@ -1,1 +1,0 @@
-Þetta er verkefni 1
