@@ -4,4 +4,6 @@
 
 **Verkferlið:** Við gerðina á hulstrinu var vefsíðan Tinkercad notuð en þar voru fullkomin tól til þess að geta búið þetta hulstur til. Síðan var Arduino-inn sjálfur notaður til þess að hægt væri að vita öll mál.
 
-[Tengill á hönnunarteikningu](https://www.tinkercad.com/things/ilZuGHtR6MK-amazing-juttuli-wolt/edit?sharecode=zUJAlPU4pwDU7kMkxNmkE7LhrpdK7uMWXX3405dm-xc)
+[Tengill á hönnunarteikningu](https://www.tinkercad.com/things/ilZuGHtR6MK)
+
+[Tengill á hönnunarteikninguna í Github](Amazing Juttuli-Wolt (1).stl)
