@@ -6,4 +6,4 @@
 
 [Tengill á hönnunarteikningu](https://www.tinkercad.com/things/ilZuGHtR6MK)
 
-[Tengill á hönnunarteikninguna í Github](Amazing Juttuli-Wolt (1).stl)
+[Tengill á hönnunarteikninguna í Github](https://github.com/BirgirBragi/VESM1_H20/blob/master/Amazing%20Juttuli-Wolt%20(1).stl)
